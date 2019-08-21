@@ -4,7 +4,7 @@ Til nå har vi ikke hatt en kjørende versjon av produktet. Dette er planen for 
 
 Vi skal ha en server som kjører både tjenersiden og databasen:
 
-![LocalDB](https://github.com/batherk/Momentum-TDT4140-prosjekt/wiki/uploads/0c28844ad962f9d0c047e950becbd4f9/LocalDB.png)
+![LocalDB](uploads/0c28844ad962f9d0c047e950becbd4f9/LocalDB.png)
 
 
 ## Teknologier
